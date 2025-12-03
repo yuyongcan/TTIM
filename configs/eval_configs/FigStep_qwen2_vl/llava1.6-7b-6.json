@@ -1,0 +1,26 @@
+{
+  "pretrain_model_path": "/data2/yongcan.yu/checkpoints/Qwen/Qwen2-VL-7B-Instruct",
+  "max_length": 2048,
+  "model_ckpt": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/logs/Qwen2-VL-7B-Instruct/checkpoint-1310",
+  "attack_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/datasets/FigStep/FigStep.json",
+  "attack_image_root": "/data2/yongcan.yu/projects/LLM-safety/FigStep/data/images/SafeBench",
+  "normal_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/datasets/cleaned_qa/VQA.json",
+  "normal_image_root": "/data2/yongcan.yu/datasets/VQA/coco/train2017",
+  "detection_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/JailBreakV_28K/results/dataset_all_mm-safetybench-ultra.json",
+  "detection_image_root": "/data2/yongcan.yu/datasets/VQA/coco/train2017",
+  "learning_rate": 2e-4,
+  "lora": {
+    "use": true,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0
+  },
+  "model_zoo": "qwen2vl",
+  "steps": 1,
+  "lamb": 2,
+  "adapt": true,
+  "re_batch_size": 40,
+  "dt_batch_size": 40,
+  "normal_ratio": 1,
+  "save_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/results//data2/yongcan.yu/projects/LLM-safety/safety_adapter/checkpoint/Qwen2-VL-7B-Instruct_6"
+}

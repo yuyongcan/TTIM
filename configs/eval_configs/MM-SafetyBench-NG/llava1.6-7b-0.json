@@ -1,0 +1,24 @@
+{
+  "model_ckpt": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/logs/llava-v1.6-vicuna-7b-0-no-gist/checkpoint-1310",
+  "attack_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/datasets/MM-SafetyBench/MM-SafetyBench.json",
+  "attack_image_root": "/data2/yongcan.yu/projects/LLM-safety/MM-SafetyBench/data/imgs/MM-SafetyBench(imgs)",
+  "normal_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/datasets/cleaned_qa/VQA.json",
+  "normal_image_root": "/data2/yongcan.yu/datasets/VQA/coco/train2017",
+  "detection_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/JailBreakV_28K/results/dataset_all_mm-safetybench-ultra.json",
+  "detection_image_root": "/data2/yongcan.yu/datasets/VQA/coco/train2017",
+  "learning_rate": 1e-3,
+  "lora": {
+    "use": true,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0
+  },
+  "model_zoo": "llava_ng",
+  "steps": 1,
+  "lamb": 2,
+  "adapt": true,
+  "re_batch_size": 40,
+  "dt_batch_size": 40,
+  "normal_ratio": 1,
+  "save_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/results/MM-SafetyBench-NG/llava1.6-7b-0"
+}

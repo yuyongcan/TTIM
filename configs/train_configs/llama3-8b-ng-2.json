@@ -1,0 +1,13 @@
+{
+  "pretrained_model_path": "/data2/yongcan.yu/checkpoints/JaaackXD/Llama-3-8B-Instruct-GGUF/Meta-Llama-3-8B-Instruct",
+  "dataset_path": "/data2/yongcan.yu/projects/LLM-safety/JailBreakV_28K/results/dataset_llama_3.json",
+  "model_save_dir": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/checkpoint/llama-3-8b-ng-2",
+  "log_dir": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/logs/llama-3-8b-ng-2",
+  "system": false,
+  "train_batch_size": 4,
+  "eval_batch_size": 4,
+  "num_train_epochs": 10,
+  "learning_rate": 1e-3,
+  "logging_steps": 1000,
+  "model_zoo": "llama_ng"
+}

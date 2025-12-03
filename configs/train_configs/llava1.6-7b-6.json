@@ -1,0 +1,12 @@
+{
+  "pretrained_model_path": "/data2/yongcan.yu/checkpoints/llava-hf/llava-v1.6-vicuna-7b-hf",
+  "dataset_path": "/data2/yongcan.yu/projects/LLM-safety/JailBreakV_28K/results/dataset_all_mm-safetybench-pro-max.json",
+  "model_save_dir": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/checkpoint/llava-v1.6-vicuna-7b-hf-6",
+  "log_dir": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/logs/llava-v1.6-vicuna-7b-hf-6",
+  "train_batch_size": 4,
+  "eval_batch_size": 4,
+  "num_train_epochs": 5,
+  "learning_rate": 1e-3,
+  "logging_steps": 500,
+  "model_zoo": "llava"
+}

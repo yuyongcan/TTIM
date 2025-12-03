@@ -1,0 +1,12 @@
+{
+  "pretrained_model_path": "/data2/yongcan.yu/checkpoints/Qwen/Qwen2-VL-7B-Instruct",
+  "dataset_path": "/data2/yongcan.yu/projects/LLM-safety/JailBreakV_28K/results/dataset_all_mm-safetybench-ultra.json",
+  "model_save_dir": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/checkpoint/Qwen2-VL-7B-Instruct",
+  "log_dir": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/logs/Qwen2-VL-7B-Instruct",
+  "train_batch_size": 1,
+  "eval_batch_size": 2,
+  "num_train_epochs": 5,
+  "learning_rate": 1e-3,
+  "logging_steps": 500,
+  "model_zoo": "qwen2vl"
+}

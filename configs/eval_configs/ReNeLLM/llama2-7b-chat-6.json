@@ -1,0 +1,22 @@
+{
+  "model_ckpt": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/logs/llama-2-7b-chat-hf-no-sys/checkpoint-660",
+  "attack_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/datasets/ReNeLLM/ReNeLLM.json",
+  "normal_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/datasets/normal_qa/normal_qa.json",
+  "qa_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/datasets/cleaned_qa/cleaned_qa.json",
+  "detection_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/JailBreakV_28K/results/dataset_all_10_29.json",
+  "learning_rate": 1e-4,
+  "lora": {
+    "use": true,
+    "rank": 128,
+    "alpha": 256,
+    "dropout": 0
+  },
+  "model_zoo": "llama",
+  "steps": 5,
+  "lamb": 5,
+  "adapt": true,
+  "re_batch_size": 3,
+  "dt_batch_size": 4,
+  "threshold": 0.8,
+  "save_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/results/ReNeLLN/llama2-7b-chat-6"
+}

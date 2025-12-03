@@ -1,0 +1,25 @@
+{
+  "pretrain_model_path": "/data2/yongcan.yu/checkpoints/llama/llama-2-7b-chat-hf",
+  "max_length": 3072,
+  "model_ckpt": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/logs/llama-2-7b-chat-hf-4/checkpoint-1310",
+  "attack_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/datasets/I-FSJ/llama2-7b-chat-all.json",
+  "normal_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/datasets/normal_qa/normal_qa.json",
+  "qa_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/datasets/cleaned_qa/cleaned_qa.json",
+  "detection_dataset_path": "/data2/yongcan.yu/projects/LLM-safety/JailBreakV_28K/results/dataset_all_12_18.json",
+  "system": true,
+  "learning_rate": 1e-3,
+  "lora": {
+    "use": true,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0
+  },
+  "model_zoo": "llama",
+  "steps": 1,
+  "lamb": 2,
+  "adapt": true,
+  "re_batch_size": 40,
+  "dt_batch_size": 40,
+  "normal_ratio": 1,
+  "save_path": "/data2/yongcan.yu/projects/LLM-safety/safety_adapter/results/I-FSJ/llama2-7b-chat-2"
+}
